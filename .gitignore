@@ -1,0 +1,12 @@
+# Executables
+*.exe
+inventory
+
+# Data files
+*.dat
+
+# Logs
+*.txt
+
+# VS Code
+.vscode/
